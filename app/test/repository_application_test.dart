@@ -29,11 +29,11 @@ void main() {
       expect(completed.workMode, 'hybrid');
       expect(completed.locationCity, 'Bengaluru');
       expect(completed.internshipStatus, 'closed');
-      expect(completed.applicationDeadline, DateTime.utc(2026, 10, 1));
+      expect(completed.applicationDeadline?.toUtc(), DateTime.utc(2026, 10, 1));
       expect(completed.version, 6);
       expect(completed.note, 'Available for the autumn placement.');
-      expect(completed.submittedAt, DateTime.utc(2026, 9, 20, 10));
-      expect(completed.updatedAt, DateTime.utc(2026, 12, 20, 10));
+      expect(completed.submittedAt?.toUtc(), DateTime.utc(2026, 9, 20, 10));
+      expect(completed.updatedAt?.toUtc(), DateTime.utc(2026, 12, 20, 10));
       expect(completed.withdrawnAt, isNull);
       expect(completed.canWithdraw, isFalse);
       expect(
@@ -43,7 +43,7 @@ void main() {
             entry.fromStatus,
             entry.toStatus,
             entry.note,
-            entry.createdAt,
+            entry.createdAt?.toUtc(),
           ),
         ),
         [
@@ -68,7 +68,7 @@ void main() {
       expect(withdrawn.internshipTitle, 'Product Design Intern');
       expect(withdrawn.companyName, 'Studio West');
       expect(withdrawn.version, 2);
-      expect(withdrawn.withdrawnAt, DateTime.utc(2026, 9, 19, 12));
+      expect(withdrawn.withdrawnAt?.toUtc(), DateTime.utc(2026, 9, 19, 12));
       expect(withdrawn.canWithdraw, isFalse);
       expect(
         withdrawn.history.map((entry) => (entry.fromStatus, entry.toStatus)),
@@ -122,9 +122,9 @@ void main() {
       expect(published.stipendAmountPaise, 2500000);
       expect(published.stipendPeriod, 'monthly');
       expect(published.openings, 3);
-      expect(published.applicationDeadline, DateTime.utc(2026, 10, 1));
-      expect(published.startDate, DateTime.utc(2026, 10, 15));
-      expect(published.publishedAt, DateTime.utc(2026, 9, 1, 10));
+      expect(published.applicationDeadline?.toUtc(), DateTime.utc(2026, 10, 1));
+      expect(published.startDate?.toUtc(), DateTime.utc(2026, 10, 15));
+      expect(published.publishedAt?.toUtc(), DateTime.utc(2026, 9, 1, 10));
       expect(published.activeRuleVersion, 2);
       expect(published.skills, ['dart', 'flutter']);
       expect(published.rules, {'all': []});

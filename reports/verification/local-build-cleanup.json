@@ -1,0 +1,198 @@
+{
+  "startedAt": "2026-12-26T03:57:10.256Z",
+  "root": "D:/opene/malu",
+  "scope": "Only explicitly authorized project build data, downloaded toolchains, and named global Gradle cache directories.",
+  "systemDriveBefore": {
+    "drive": "C:",
+    "freeBytes": 582463488
+  },
+  "stoppedProcesses": [],
+  "targets": [
+    {
+      "path": "D:/opene/malu/.tools",
+      "existedBefore": true,
+      "status": "removed",
+      "remains": false
+    },
+    {
+      "path": "D:/opene/malu/.tmp",
+      "existedBefore": true,
+      "status": "removed",
+      "remains": false
+    },
+    {
+      "path": "D:/opene/malu/app/build",
+      "existedBefore": true,
+      "status": "removed",
+      "remains": false
+    },
+    {
+      "path": "D:/opene/malu/app/.dart_tool",
+      "existedBefore": true,
+      "status": "removed",
+      "remains": false
+    },
+    {
+      "path": "D:/opene/malu/app/.flutter-plugins",
+      "existedBefore": false,
+      "status": "already_absent",
+      "remains": false
+    },
+    {
+      "path": "D:/opene/malu/app/.flutter-plugins-dependencies",
+      "existedBefore": true,
+      "status": "removed",
+      "remains": false
+    },
+    {
+      "path": "D:/opene/malu/app/android/.gradle",
+      "existedBefore": true,
+      "status": "removed",
+      "remains": false
+    },
+    {
+      "path": "D:/opene/malu/app/android/.kotlin",
+      "existedBefore": false,
+      "status": "already_absent",
+      "remains": false
+    },
+    {
+      "path": "D:/opene/malu/app/android/local.properties",
+      "existedBefore": true,
+      "status": "removed",
+      "remains": false
+    },
+    {
+      "path": "D:/opene/malu/app/android/app/src/main/java/io/flutter/plugins",
+      "existedBefore": true,
+      "status": "removed",
+      "remains": false
+    },
+    {
+      "path": "C:/Users/ASUS/.gradle/caches",
+      "existedBefore": true,
+      "status": "removed",
+      "remains": false
+    },
+    {
+      "path": "C:/Users/ASUS/.gradle/wrapper/dists",
+      "existedBefore": true,
+      "status": "removed",
+      "remains": false
+    },
+    {
+      "path": "C:/Users/ASUS/.gradle/daemon",
+      "existedBefore": true,
+      "status": "removed",
+      "remains": false
+    },
+    {
+      "path": "C:/Users/ASUS/.gradle/native",
+      "existedBefore": true,
+      "status": "removed",
+      "remains": false
+    },
+    {
+      "path": "C:/Users/ASUS/.gradle/notifications",
+      "existedBefore": true,
+      "status": "removed",
+      "remains": false
+    },
+    {
+      "path": "C:/Users/ASUS/.gradle/.tmp",
+      "existedBefore": true,
+      "status": "removed",
+      "remains": false
+    }
+  ],
+  "removedPaths": [
+    "D:/opene/malu/app/build",
+    "D:/opene/malu/app/.dart_tool",
+    "D:/opene/malu/app/.flutter-plugins-dependencies",
+    "D:/opene/malu/app/android/.gradle",
+    "D:/opene/malu/.tools",
+    "D:/opene/malu/app/android/local.properties",
+    "D:/opene/malu/app/android/app/src/main/java/io/flutter/plugins",
+    "D:/opene/malu/.tmp",
+    "C:/Users/ASUS/.gradle/daemon",
+    "C:/Users/ASUS/.gradle/native",
+    "C:/Users/ASUS/.gradle/caches",
+    "C:/Users/ASUS/.gradle/notifications",
+    "C:/Users/ASUS/.gradle/.tmp",
+    "C:/Users/ASUS/.gradle/wrapper/dists"
+  ],
+  "remainingErrors": [],
+  "absenceConfirmation": [
+    {
+      "path": "D:/opene/malu/.tools",
+      "absent": true
+    },
+    {
+      "path": "D:/opene/malu/.tmp",
+      "absent": true
+    },
+    {
+      "path": "D:/opene/malu/app/build",
+      "absent": true
+    },
+    {
+      "path": "D:/opene/malu/app/.dart_tool",
+      "absent": true
+    },
+    {
+      "path": "D:/opene/malu/app/.flutter-plugins",
+      "absent": true
+    },
+    {
+      "path": "D:/opene/malu/app/.flutter-plugins-dependencies",
+      "absent": true
+    },
+    {
+      "path": "D:/opene/malu/app/android/.gradle",
+      "absent": true
+    },
+    {
+      "path": "D:/opene/malu/app/android/.kotlin",
+      "absent": true
+    },
+    {
+      "path": "D:/opene/malu/app/android/local.properties",
+      "absent": true
+    },
+    {
+      "path": "D:/opene/malu/app/android/app/src/main/java/io/flutter/plugins",
+      "absent": true
+    },
+    {
+      "path": "C:/Users/ASUS/.gradle/caches",
+      "absent": true
+    },
+    {
+      "path": "C:/Users/ASUS/.gradle/wrapper/dists",
+      "absent": true
+    },
+    {
+      "path": "C:/Users/ASUS/.gradle/daemon",
+      "absent": true
+    },
+    {
+      "path": "C:/Users/ASUS/.gradle/native",
+      "absent": true
+    },
+    {
+      "path": "C:/Users/ASUS/.gradle/notifications",
+      "absent": true
+    },
+    {
+      "path": "C:/Users/ASUS/.gradle/.tmp",
+      "absent": true
+    }
+  ],
+  "allTargetsAbsent": true,
+  "systemDriveAfter": {
+    "drive": "C:",
+    "freeBytes": 2989703168
+  },
+  "systemDriveFreeBytesDelta": 2407239680,
+  "completedAt": "2026-12-26T04:04:57.843Z"
+}
