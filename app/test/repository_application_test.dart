@@ -157,10 +157,11 @@ void main() {
 
 AppRepository _repositoryReturning(List<Map<String, Object?>> responseBody) {
   final httpClient = MockClient(
-    (_) async => http.Response(
+    (request) async => http.Response(
       jsonEncode(responseBody),
       200,
       headers: {'content-type': 'application/json'},
+      request: request,
     ),
   );
   final client = SupabaseClient(
