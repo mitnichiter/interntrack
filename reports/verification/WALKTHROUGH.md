@@ -16,7 +16,7 @@ The app does not copy the reference's shipping brands, watermark, barcode, or no
 
 ## Get the Android app
 
-Open the private [GitHub repository](https://github.com/mitnichiter/interntrack), then **Actions → Android development APK**. Open a successful run and download the `interntrack-development-apk` artifact. Extract `app-release.apk`, transfer it to an Android device, and install it. Android might require permission to install from that download source.
+Download the [successful APK artifact](https://github.com/mitnichiter/interntrack/actions/runs/51896760553/artifacts/17891274297) from the private repository. Extract `app-release.apk`, transfer it to an Android device, and install it. Android might require permission to install from that download source. The [Actions run](https://github.com/mitnichiter/interntrack/actions/runs/51896760553) passed all 37 tests and produced the 58.2 MB APK.
 
 The artifact uses the existing development/debug signing configuration even though Flutter builds it in release mode. It targets the configured development Supabase project. It is not a production-store-signed release. Installation and operation on a physical Android device have not been verified here.
 
@@ -99,8 +99,10 @@ The test accelerates the lifecycle using dates accepted by the real RPCs; it doe
 | `node scripts/walkthrough.mjs --keep-fixtures` | 159 passed, 0 failed; external/unimplemented items separately classified |
 | `node scripts/walkthrough.mjs --cleanup` | 29 passed, 0 failed |
 | Reference UI widget tests | 33 passed across mobile/desktop, light/dark, large text, validation, navigation, and shared components |
-| Final raw-array parser regressions | Included in the Actions workflow; use that run's test result rather than an unobserved local claim |
+| Final raw-array parser regressions | All 4 passed in Actions; 37 total UI/repository tests passed |
 | Physical Android installation/video calls | Not verified |
+| `flutter analyze --no-pub --no-fatal-infos --no-fatal-warnings` | Passed with 36 warning/info findings and no analysis errors |
+| `flutter build apk --release --no-pub --dart-define-from-file=...` in Actions | Passed; 58.2 MB development APK uploaded |
 
 Detailed evidence:
 
@@ -108,6 +110,8 @@ Detailed evidence:
 - [Student browser report](student-browser.json)
 - [Recruiter browser report](recruiter-browser.json)
 - [Administrator browser report](admin-browser.json)
+- [Successful Actions build and artifact evidence](actions-build.json)
+- [Local build/cache cleanup proof](local-build-cleanup.json)
 
 ## Limits—not an entire-project green claim
 

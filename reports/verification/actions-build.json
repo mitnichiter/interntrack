@@ -1,0 +1,95 @@
+{
+  "repository": "https://github.com/mitnichiter/interntrack",
+  "runUrl": "https://github.com/mitnichiter/interntrack/actions/runs/51896760553",
+  "headSha": "9b86620d386dd9eaee1af7d839f53f5ac67985d2",
+  "conclusion": "success",
+  "testsPassed": 37,
+  "analysisFindings": 36,
+  "analysisErrors": 0,
+  "apkSizeDisplay": "58.2 MB",
+  "signing": "development/debug signing; not production-store signed",
+  "artifacts": [
+    {
+      "id": 17891274297,
+      "name": "interntrack-development-apk",
+      "sizeBytes": 58216692,
+      "expired": false,
+      "digest": "sha256:5b1e52840f922f20904f786522f4d804aca530068af1874ef3dede1100fe1602",
+      "url": "https://github.com/mitnichiter/interntrack/actions/runs/51896760553/artifacts/17891274297"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Set up job",
+      "conclusion": "success"
+    },
+    {
+      "name": "Check out source",
+      "conclusion": "success"
+    },
+    {
+      "name": "Prepare public client configuration",
+      "conclusion": "success"
+    },
+    {
+      "name": "Set up Java 17 for Gradle and AGP 9",
+      "conclusion": "success"
+    },
+    {
+      "name": "Set up Flutter 3.50.4 stable",
+      "conclusion": "success"
+    },
+    {
+      "name": "Cache Gradle downloads only",
+      "conclusion": "success"
+    },
+    {
+      "name": "Set up Android SDK and accept licenses noninteractively",
+      "conclusion": "success"
+    },
+    {
+      "name": "Install Flutter dependencies",
+      "conclusion": "success"
+    },
+    {
+      "name": "Run offline UI and repository tests",
+      "conclusion": "success"
+    },
+    {
+      "name": "Analyze Dart errors",
+      "conclusion": "success"
+    },
+    {
+      "name": "Build release-mode development APK",
+      "conclusion": "success"
+    },
+    {
+      "name": "Upload development APK (not store-signed)",
+      "conclusion": "success"
+    },
+    {
+      "name": "Remove temporary client configuration",
+      "conclusion": "success"
+    },
+    {
+      "name": "Post Cache Gradle downloads only",
+      "conclusion": "success"
+    },
+    {
+      "name": "Post Set up Flutter 3.50.4 stable",
+      "conclusion": "success"
+    },
+    {
+      "name": "Post Set up Java 17 for Gradle and AGP 9",
+      "conclusion": "success"
+    },
+    {
+      "name": "Post Check out source",
+      "conclusion": "success"
+    },
+    {
+      "name": "Complete job",
+      "conclusion": "success"
+    }
+  ]
+}
