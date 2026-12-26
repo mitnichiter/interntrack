@@ -1,0 +1,1431 @@
+{
+  "version": 1,
+  "mode": "keep-fixtures",
+  "startedAt": "2026-12-26T03:04:18.257Z",
+  "finishedAt": "2026-12-26T03:04:44.985Z",
+  "summary": {
+    "passed": 159,
+    "failed": 0,
+    "unavailable": 3,
+    "browserRequired": 2,
+    "notImplemented": 3
+  },
+  "results": [
+    {
+      "case": "safety/app-and-script-backend-match",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "auth/student/password-session",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "auth/student/bootstrap-role",
+      "expected": "student",
+      "actual": "student",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "auth/student-reapply/password-session",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "auth/student-reapply/bootstrap-role",
+      "expected": "student",
+      "actual": "student",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "auth/recruiter/password-session",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "auth/recruiter/bootstrap-role",
+      "expected": "student",
+      "actual": "student",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "auth/admin/password-session",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "auth/admin/bootstrap-role",
+      "expected": "admin",
+      "actual": "admin",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "auth/refresh/identity",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "profile/student/save",
+      "expected": "Software engineering student",
+      "actual": "Software engineering student",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "profile/student/reference-skills",
+      "expected": 3,
+      "actual": 3,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "profile/student/proof-pending",
+      "expected": "pending",
+      "actual": "pending",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "profile/student/readback",
+      "expected": {
+        "headline": "Software engineering student",
+        "resume": true,
+        "education": true,
+        "skills": [
+          "dart",
+          "flutter",
+          "git"
+        ]
+      },
+      "actual": {
+        "headline": "Software engineering student",
+        "resume": true,
+        "education": true,
+        "skills": [
+          "dart",
+          "flutter",
+          "git"
+        ]
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "storage/student/resumes/signed-download",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "storage/admin/proofs/signed-download",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "privacy/student/other-student-proof-denied",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "profile/student-reapply/save",
+      "expected": "Software engineering student",
+      "actual": "Software engineering student",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "profile/student-reapply/reference-skills",
+      "expected": 3,
+      "actual": 3,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "profile/student-reapply/proof-pending",
+      "expected": "pending",
+      "actual": "pending",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "profile/student-reapply/readback",
+      "expected": {
+        "headline": "Software engineering student",
+        "resume": true,
+        "education": true,
+        "skills": [
+          "dart",
+          "flutter",
+          "git"
+        ]
+      },
+      "actual": {
+        "headline": "Software engineering student",
+        "resume": true,
+        "education": true,
+        "skills": [
+          "dart",
+          "flutter",
+          "git"
+        ]
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "storage/student-reapply/resumes/signed-download",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "storage/admin/proofs/signed-download",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "privacy/student-reapply/other-student-proof-denied",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "profile/education-edited",
+      "expected": "Software",
+      "actual": "Software",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "profile/education-deleted",
+      "expected": false,
+      "actual": false,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "company/profile-updated",
+      "expected": "Software",
+      "actual": "Software",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "company/recruiter-role-and-membership",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "company/verification-pending",
+      "expected": "pending",
+      "actual": "pending",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "trust/queue-fixtures",
+      "expected": {
+        "students": true,
+        "company": true
+      },
+      "actual": {
+        "students": true,
+        "company": true
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "trust/student/verified",
+      "expected": "verified",
+      "actual": "verified",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "trust/proof-rejection",
+      "expected": "rejected",
+      "actual": "rejected",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "trust/student-reapply/verified",
+      "expected": "verified",
+      "actual": "verified",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "trust/company-verified",
+      "expected": "verified",
+      "actual": "verified",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "postings/main/draft",
+      "expected": "draft",
+      "actual": "draft",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "postings/main/published",
+      "expected": "published",
+      "actual": "published",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "postings/reapply/draft",
+      "expected": "draft",
+      "actual": "draft",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "postings/reapply/published",
+      "expected": "published",
+      "actual": "published",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "postings/decline/draft",
+      "expected": "draft",
+      "actual": "draft",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "postings/decline/published",
+      "expected": "published",
+      "actual": "published",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "postings/edit-openings",
+      "expected": 6,
+      "actual": 6,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "postings/closed",
+      "expected": "closed",
+      "actual": "closed",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "postings/reopened",
+      "expected": "published",
+      "actual": "published",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "postings/recruiter-list",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "discovery/filtered-search",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "discovery/duplicate-save-idempotent",
+      "expected": [
+        "c6c335e5-bd9c-4661-a3eb-0ac5c53f67ed"
+      ],
+      "actual": [
+        "c6c335e5-bd9c-4661-a3eb-0ac5c53f67ed"
+      ],
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "discovery/saved-search",
+      "expected": [
+        "c6c335e5-bd9c-4661-a3eb-0ac5c53f67ed"
+      ],
+      "actual": [
+        "c6c335e5-bd9c-4661-a3eb-0ac5c53f67ed"
+      ],
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "discovery/unsaved",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "eligibility/verified-education-and-resume",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "eligibility/verified-fact",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "discovery/detail-contract",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "moderation/report-open",
+      "expected": "open",
+      "actual": "open",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "moderation/report-in-admin-queue",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "moderation/report-dismissed",
+      "expected": "dismissed",
+      "actual": "dismissed",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "moderation/paused",
+      "expected": "paused",
+      "actual": "paused",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "moderation/paused-hidden",
+      "expected": false,
+      "actual": false,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "moderation/removed",
+      "expected": "removed",
+      "actual": "removed",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "moderation/restored",
+      "expected": {
+        "status": "published",
+        "moderation": "active"
+      },
+      "actual": {
+        "status": "published",
+        "moderation": "active"
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "applications/main/submitted",
+      "expected": "submitted",
+      "actual": "submitted",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "applications/withdrawn/submitted",
+      "expected": "submitted",
+      "actual": "submitted",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "applications/withdrawn",
+      "expected": "withdrawn",
+      "actual": "withdrawn",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "applications/reapply/submitted",
+      "expected": "submitted",
+      "actual": "submitted",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "applications/reapply-new-record",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "applications/withdraw-reapply-history",
+      "expected": {
+        "withdrawn": true,
+        "active": 1
+      },
+      "actual": {
+        "withdrawn": true,
+        "active": 1
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/delete-draft-question",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/authoring-readback",
+      "expected": {
+        "questions": 2,
+        "marks": 5
+      },
+      "actual": {
+        "questions": 2,
+        "marks": 5
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/published",
+      "expected": "published",
+      "actual": "published",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/admin-list",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/student-list",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/recruiter-catalog",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/attached-to-posting",
+      "expected": "900beb21-70be-46b2-a67b-3d98ebf81377",
+      "actual": "900beb21-70be-46b2-a67b-3d98ebf81377",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/student/answers-not-leaked",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/student/autosave/1",
+      "expected": [
+        "a"
+      ],
+      "actual": [
+        "a"
+      ],
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/student/autosave/2",
+      "expected": [
+        "a",
+        "c"
+      ],
+      "actual": [
+        "a",
+        "c"
+      ],
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/student/resume",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/student/server-score",
+      "expected": {
+        "status": "submitted",
+        "score": 5,
+        "max": 5,
+        "percent": 100,
+        "passed": true
+      },
+      "actual": {
+        "status": "submitted",
+        "score": 5,
+        "max": 5,
+        "percent": 100,
+        "passed": true
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/student/result-review",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/student-reapply/answers-not-leaked",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/student-reapply/autosave/1",
+      "expected": [
+        "b"
+      ],
+      "actual": [
+        "b"
+      ],
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/student-reapply/autosave/2",
+      "expected": [
+        "b"
+      ],
+      "actual": [
+        "b"
+      ],
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/student-reapply/resume",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/student-reapply/server-score",
+      "expected": {
+        "status": "submitted",
+        "score": 0,
+        "max": 5,
+        "percent": 0,
+        "passed": false
+      },
+      "actual": {
+        "status": "submitted",
+        "score": 0,
+        "max": 5,
+        "percent": 0,
+        "passed": false
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/student-reapply/result-review",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/leaderboard",
+      "expected": {
+        "available": true,
+        "mine": 1,
+        "percents": [
+          100,
+          0
+        ]
+      },
+      "actual": {
+        "available": true,
+        "mine": 1,
+        "percents": [
+          100,
+          0
+        ]
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/admin-attempts",
+      "expected": 2,
+      "actual": 2,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/applicant-score",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "assessments/questions-locked-after-attempt",
+      "expected": "assessment_locked",
+      "actual": "assessment_locked",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "interviews/mock-open-slot",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "interviews/mock-booked",
+      "expected": {
+        "kind": "mock",
+        "status": "scheduled",
+        "room": true
+      },
+      "actual": {
+        "kind": "mock",
+        "status": "scheduled",
+        "room": true
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "interviews/mock-booked-admin-view",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "interviews/mock-cancelled",
+      "expected": "cancelled",
+      "actual": "cancelled",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "interviews/mock-slot-reopened",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "interviews/mock-feedback",
+      "expected": {
+        "status": "completed",
+        "rating": 4
+      },
+      "actual": {
+        "status": "completed",
+        "rating": 4
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "interviews/mock-student-feedback",
+      "expected": "Clear technical reasoning.",
+      "actual": "Clear technical reasoning.",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "interviews/admin-slot-cancelled",
+      "expected": "cancelled",
+      "actual": "cancelled",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "applications/status/under_review",
+      "expected": "under_review",
+      "actual": "under_review",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "applications/status/shortlisted",
+      "expected": "shortlisted",
+      "actual": "shortlisted",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "interviews/recruitment-scheduled",
+      "expected": "interview_scheduled",
+      "actual": "interview_scheduled",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "interviews/recruitment-cancelled",
+      "expected": "shortlisted",
+      "actual": "shortlisted",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "interviews/recruitment-selection",
+      "expected": {
+        "status": "completed",
+        "application": "selected",
+        "recommendation": "select"
+      },
+      "actual": {
+        "status": "completed",
+        "application": "selected",
+        "recommendation": "select"
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "interviews/recruitment-student-feedback",
+      "expected": 92,
+      "actual": 92,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "interviews/student-list",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "interviews/recruiter-list",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "offers/sent",
+      "expected": {
+        "offer": "sent",
+        "application": "offer_sent"
+      },
+      "actual": {
+        "offer": "sent",
+        "application": "offer_sent"
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "offers/student-list",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "offers/recruiter-detail",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "offers/accepted",
+      "expected": {
+        "offer": "accepted",
+        "application": "offer_accepted"
+      },
+      "actual": {
+        "offer": "accepted",
+        "application": "offer_accepted"
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "offers/internship-started",
+      "expected": "internship_active",
+      "actual": "internship_active",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "certificates/issued-on-completion",
+      "expected": {
+        "application": "completed",
+        "owner": true,
+        "dates": true
+      },
+      "actual": {
+        "application": "completed",
+        "owner": true,
+        "dates": true
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "applications/decline/submitted",
+      "expected": "submitted",
+      "actual": "submitted",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "applications/status/shortlisted",
+      "expected": "shortlisted",
+      "actual": "shortlisted",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "offers/decline-candidate-selected",
+      "expected": "selected",
+      "actual": "selected",
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "offers/declined",
+      "expected": {
+        "offer": "declined",
+        "application": "offer_declined"
+      },
+      "actual": {
+        "offer": "declined",
+        "application": "offer_declined"
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "certificates/student-view",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "certificates/admin-view",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "certificates/public-valid",
+      "expected": {
+        "found": true,
+        "valid": true,
+        "revoked": false
+      },
+      "actual": {
+        "found": true,
+        "valid": true,
+        "revoked": false
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "certificates/public-no-private-fields",
+      "expected": false,
+      "actual": false,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "certificates/unknown-token",
+      "expected": false,
+      "actual": false,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "external/verify-edge-function",
+      "expected": "deployed public HTML verification",
+      "actual": {
+        "httpStatus": 404,
+        "reason": "not_deployed_or_public_access_not_configured"
+      },
+      "pass": null,
+      "status": "unavailable"
+    },
+    {
+      "case": "certificates/revoked-record",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "certificates/public-revoked",
+      "expected": {
+        "found": true,
+        "valid": false,
+        "revoked": true
+      },
+      "actual": {
+        "found": true,
+        "valid": false,
+        "revoked": true
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "applications/recruiter-history",
+      "expected": [
+        "submitted",
+        "under_review",
+        "shortlisted",
+        "interview_scheduled",
+        "shortlisted",
+        "interview_scheduled",
+        "selected",
+        "offer_sent",
+        "offer_accepted",
+        "internship_active",
+        "completed"
+      ],
+      "actual": [
+        "submitted",
+        "under_review",
+        "shortlisted",
+        "interview_scheduled",
+        "shortlisted",
+        "interview_scheduled",
+        "selected",
+        "offer_sent",
+        "offer_accepted",
+        "internship_active",
+        "completed"
+      ],
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "applications/student-history",
+      "expected": [
+        "submitted",
+        "under_review",
+        "shortlisted",
+        "interview_scheduled",
+        "shortlisted",
+        "interview_scheduled",
+        "selected",
+        "offer_sent",
+        "offer_accepted",
+        "internship_active",
+        "completed"
+      ],
+      "actual": [
+        "submitted",
+        "under_review",
+        "shortlisted",
+        "interview_scheduled",
+        "shortlisted",
+        "interview_scheduled",
+        "selected",
+        "offer_sent",
+        "offer_accepted",
+        "internship_active",
+        "completed"
+      ],
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "applications/completed-applicant-filter",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/student/generated",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/student/count",
+      "expected": 14,
+      "actual": 14,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "privacy/student/notifications-isolated",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/student/single-read",
+      "expected": 13,
+      "actual": 13,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/student/mark-all",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/student/persisted-read",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/student-reapply/generated",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/student-reapply/count",
+      "expected": 10,
+      "actual": 10,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "privacy/student-reapply/notifications-isolated",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/student-reapply/single-read",
+      "expected": 9,
+      "actual": 9,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/student-reapply/mark-all",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/student-reapply/persisted-read",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/recruiter/generated",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/recruiter/count",
+      "expected": 6,
+      "actual": 6,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "privacy/recruiter/notifications-isolated",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/recruiter/single-read",
+      "expected": 5,
+      "actual": 5,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/recruiter/mark-all",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/recruiter/persisted-read",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/admin/generated",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/admin/count",
+      "expected": 2,
+      "actual": 2,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "privacy/admin/notifications-isolated",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/admin/single-read",
+      "expected": 1,
+      "actual": 1,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/admin/mark-all",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "notifications/admin/persisted-read",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "admin/dashboard-real-counts",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "admin/fixture-audit-trail",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "settings/analytics-accepted",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "settings/analytics-persisted",
+      "expected": 1,
+      "actual": 1,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "privacy/profile-isolated",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "settings/account-export",
+      "expected": "implemented export API",
+      "actual": "No account export RPC or repository workflow is implemented.",
+      "pass": null,
+      "status": "not_implemented"
+    },
+    {
+      "case": "settings/privacy-and-terms-pages",
+      "expected": "rendered static legal content",
+      "actual": "Static Flutter pages require the browser walkthrough; no backend mutation exists.",
+      "pass": null,
+      "status": "browser_required"
+    },
+    {
+      "case": "auth/delete-account/password-session",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "settings/delete-account-rpc",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "settings/deleted-profile-absent",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "settings/deleted-auth-user-absent",
+      "expected": 404,
+      "actual": 404,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "external/email-outbox-generated",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "external/email-provider-delivery",
+      "expected": "provider delivery independently observed",
+      "actual": {
+        "pending": 32,
+        "sent": 0,
+        "failed": 0,
+        "reason": "No fixture-scoped worker contract; invoking process-outbox would process unrelated pending mail. Inbox delivery is not observed."
+      },
+      "pass": null,
+      "status": "unavailable"
+    },
+    {
+      "case": "external/email-worker-deployment",
+      "expected": "deployed authenticated worker",
+      "actual": {
+        "httpStatus": 404,
+        "reason": "not_deployed"
+      },
+      "pass": null,
+      "status": "unavailable"
+    },
+    {
+      "case": "external/push-delivery",
+      "expected": "implemented push delivery service",
+      "actual": "No push delivery worker or device registration workflow is implemented.",
+      "pass": null,
+      "status": "not_implemented"
+    },
+    {
+      "case": "external/certificate-pdf",
+      "expected": "implemented certificate PDF renderer",
+      "actual": "Certificates expose an in-app document and public verification; no generated PDF endpoint is implemented.",
+      "pass": null,
+      "status": "not_implemented"
+    },
+    {
+      "case": "external/interview-video",
+      "expected": "live two-party video meeting",
+      "actual": "Meeting-room identifiers are asserted; media connectivity requires real browser participants and is not claimed.",
+      "pass": null,
+      "status": "browser_required"
+    },
+    {
+      "case": "auth/signout-response",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "case": "auth/signin-after-signout",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "status": "passed"
+    }
+  ]
+}

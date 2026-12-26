@@ -1,0 +1,85 @@
+{
+  "role": "admin",
+  "baseUrl": "http://127.0.0.1:8081",
+  "method": "Real isolated incognito browser context; genuine generated administrator credentials entered through visible login; real fixture backend; no auth/app-state injection and no domain data mutation.",
+  "bundle": "Stable8081 reference UI build supplied by main before minor admin source restoration; final rebuilt artifact not verified here.",
+  "cases": [
+    {
+      "case": "Genuine isolated admin login and operations dashboard",
+      "result": "pass",
+      "notes": "Generated administrator identity and platform counts rendered; dashboard destination is titled Operations. Mobile390x844.",
+      "screenshots": [
+        "screenshots/admin-dashboard-mobile.png"
+      ]
+    },
+    {
+      "case": "Trust education/company/report queues",
+      "result": "pass",
+      "notes": "Review requests opens Reviews; each Education/Companies/Reports filter works. All queues0, consistent with already processed simulation fixtures; detail decisions intentionally not performed."
+    },
+    {
+      "case": "Assessments list, editor and question content",
+      "result": "pass",
+      "notes": "Published fixture Flutter foundations appears with2questions/5marks/15min/3attempts. Editor opens and displays question stems/answer keys. Existing-attempt lock disables question editing/deletion/addition and scoring settings. No save/publish/close action performed.",
+      "screenshots": [
+        "screenshots/admin-assessment-editor-mobile.png"
+      ]
+    },
+    {
+      "case": "Mock interview availability and inline slot details",
+      "result": "pass",
+      "notes": "3 fixture slots render: open Taylor, cancelled Casey, booked Morgan with Dev Walkthrough booking and fixture notes. Slot details are inline; no separate detail control exists. Add/cancel actions intentionally untouched.",
+      "screenshots": [
+        "screenshots/admin-interview-slots-mobile.png"
+      ]
+    },
+    {
+      "case": "Certificate registry and revoked detail",
+      "result": "pass",
+      "notes": "Single generated Northstar Studio/Asha certificate appears Revoked; detail shows internship dates, validity through2029 and simulated revocation reason/time. No certificate mutation.",
+      "screenshots": [
+        "screenshots/admin-revoked-certificate-mobile.png"
+      ]
+    },
+    {
+      "case": "Audit list and expandable recorded context",
+      "result": "pass",
+      "notes": "28 actions loaded. Expanding certificate_revoked shows generated administrator, record identity and reason consistent with revoked certificate. No mutation.",
+      "screenshots": [
+        "screenshots/admin-audit-log-mobile.png"
+      ]
+    },
+    {
+      "case": "Notifications",
+      "result": "pass",
+      "notes": "Notifications opens with2 already-read mock-interview booking notifications from simulation. Did not mark, delete or mutate notifications."
+    },
+    {
+      "case": "Unsaved assessment editor cancellation",
+      "result": "pass",
+      "notes": "New test opens draft editor; returning via Back leaves without saving. Add question disabled until assessment saved; no fixture changes."
+    },
+    {
+      "case": "Question editor, assessment results and rank",
+      "result": "not_verified",
+      "notes": "Published fixture question controls locked because3attempts exist. New assessment requires saving before Add question, excluded by no-mutation requirement. Admin assessment list/editor expose no results or rank navigation controls; those views were not reachable in tested admin UI."
+    },
+    {
+      "case": "Mobile runtime and layout",
+      "result": "pass",
+      "notes": "390x844 dark mobile viewport. Representative screenshots visually reviewed: dashboard/editor show no horizontal overflow or render-error stripes; DOM/body width390. Browser JS exceptions and error-level console entries: 0/0. Scrollable content continues below viewport normally. Desktop/theme matrix omitted per main resource-priority instruction."
+    }
+  ],
+  "limitations": [
+    "Earlier8080 development-server loading and stale shared profile failures were infrastructure/session setup issues, not recorded as product defects.",
+    "Screenshots saved directly to D via actual Puppeteer page.screenshot after browser screenshot temporary-C writes failed ENOSPC.",
+    "Only tested admin surfaces are supported by this report; not an entire-project pass."
+  ],
+  "screenshots": [
+    "screenshots/admin-dashboard-mobile.png",
+    "screenshots/admin-assessment-editor-mobile.png",
+    "screenshots/admin-interview-slots-mobile.png",
+    "screenshots/admin-revoked-certificate-mobile.png",
+    "screenshots/admin-audit-log-mobile.png"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "role": "recruiter",
+  "testedAt": "2026-12-26T03:51:47.990Z",
+  "origin": "http://127.0.0.1:8081",
+  "mode": "genuine isolated Chromium UI against live fixture backend; read-only except session login/sign-out",
+  "status": "partial_known_bundle_blocker",
+  "cases": [
+    {
+      "case": "Recruiter fixture sign-in",
+      "result": "pass",
+      "notes": "Authenticated using actual email/password form in an isolated Chromium context. Hiring shell loaded."
+    },
+    {
+      "case": "Hiring mobile home",
+      "result": "known_bundle_gap",
+      "notes": "Shows 0 postings / 0 published / 0 applications. Main identified stale bundle raw-array parsing issue; awaiting refreshed bundle for recheck."
+    },
+    {
+      "case": "Posting editor and eligibility controls",
+      "result": "pass",
+      "notes": "Opened New internship; inspected required title/description, location/duration/openings/stipend/date fields, skills, and Add criterion dialog. Fact dropdown visually lists Graduation year, CGPA, Degree, Field of study, Skills, Verified education, Resume uploaded. Canceled dialog and left editor without saving. Dropdown semantics were temporarily empty; screenshot captures intact rendered dialog."
+    },
+    {
+      "case": "Applicant pipeline and completed Asha dossier",
+      "result": "blocked_known_bundle_gap",
+      "notes": "Applicants displays “Your pipeline starts with a posting / Create and publish an internship to receive applications.” No posting selector, filters, or applicant cards are rendered in the current stale bundle, so Asha dossier cannot be reached. No claim about scores/interview/offer/certificate UI."
+    },
+    {
+      "case": "Company verification and profile form",
+      "result": "pass",
+      "notes": "Verified company summary includes Software sector, 11-50 size, website, Pune location and About text. Editable company name, website, sector, size, location and About fields plus Save changes were inspected without changes."
+    },
+    {
+      "case": "Notifications",
+      "result": "pass",
+      "notes": "Notification center populated with offer accepted for Asha, offer declined for Dev, and posting moderation/restoration updates; all visible items were already read. No notification actions invoked."
+    },
+    {
+      "case": "Mobile dark and desktop light layout",
+      "result": "pass_bounded",
+      "notes": "Visually inspected Hiring at 390x844 dark, Company at 390x844 dark, and Hiring at 1280x900 light. No visible clipping or Flutter overflow indicators in captured views; DOM horizontal overflow false. Long generated company name wraps within card."
+    },
+    {
+      "case": "Browser runtime errors",
+      "result": "pass_bounded",
+      "notes": "No pageerror or error-level console events observed after successful fixture login. Earlier debug-server startup timeouts and inherited stale missing-profile session were infrastructure/session issues, not counted as fixture app defects."
+    },
+    {
+      "case": "Session cleanup",
+      "result": "pass",
+      "notes": "Confirmed Sign out dialog, observed Welcome back auth page, then closed isolated context and own wrapper tab."
+    }
+  ],
+  "screenshots": [
+    "reports/verification/screenshots/recruiter-home.png",
+    "reports/verification/screenshots/recruiter-company.png",
+    "reports/verification/screenshots/recruiter-applicants.png",
+    "reports/verification/screenshots/recruiter-eligibility-menu.png",
+    "reports/verification/screenshots/recruiter-home-desktop-light.png"
+  ],
+  "notVerified": [
+    "Existing posting detail and editor populated with fixture data",
+    "Applicant pipeline filters",
+    "Completed Asha applicant dossier scores, interview, offer and certificate milestones"
+  ],
+  "limitations": [
+    "Served bundle predates main-reported raw-array parser fix; posting list and dependent applicant access empty despite populated backend notifications. Requires final refreshed-bundle recheck.",
+    "Dropdown options rendered visually but temporary semantic tree was empty; escaped via actual observed coordinates and canceled unsaved dialog. No application state injection."
+  ]
+}

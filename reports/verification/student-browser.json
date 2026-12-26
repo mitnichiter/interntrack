@@ -1,0 +1,171 @@
+{
+  "role": "student",
+  "verifiedAt": "2026-12-26T03:47:18.591Z",
+  "method": "Genuine isolated Chromium browser context, actual Flutter semantics clicks/forms, real fixture backend. No auth/storage injection, source edits or mocks.",
+  "viewports": [
+    {
+      "width": 390,
+      "height": 844,
+      "colorScheme": "dark"
+    },
+    {
+      "width": 1365,
+      "height": 900,
+      "colorScheme": "light"
+    }
+  ],
+  "cases": [
+    {
+      "case": "Student genuine login and fixture Explore search",
+      "result": "pass",
+      "notes": "Signed in through actual form in isolated browser context; private runTag search rendered three matching fixture opportunities."
+    },
+    {
+      "case": "Fixture internship eligibility and save toggle",
+      "result": "pass",
+      "notes": "Populated detail; UI changed Save internship → Remove from saved → Save internship. Scrolled eligibility shows all criteria met, verified education, matching skills and private resume; no application submitted.",
+      "screenshots": [
+        "student-internship-eligibility.png"
+      ]
+    },
+    {
+      "case": "Profile education/resume and editors",
+      "result": "pass",
+      "notes": "Verified education and education.pdf displayed; private resume.pdf metadata displayed. Opened Add education and existing Edit education forms and canceled; no profile mutation. Upload/download access not exercised.",
+      "screenshots": [
+        "student-profile.png"
+      ]
+    },
+    {
+      "case": "Privacy and terms",
+      "result": "pass",
+      "notes": "Opened both full content pages through Profile account controls; readable mobile content.",
+      "screenshots": [
+        "student-privacy.png",
+        "student-terms.png"
+      ]
+    },
+    {
+      "case": "Practice tests detail and leaderboard",
+      "result": "pass",
+      "notes": "Fixture assessment displays attempt usage, Best100% Passed and populated rank1 leaderboard with two students. Existing historical attempt review is not exposed; authorized new-attempt review covered separately.",
+      "screenshots": [
+        "student-assessment-detail.png"
+      ]
+    },
+    {
+      "case": "Interviews and feedback",
+      "result": "pass",
+      "notes": "Available mock mentor slot observed without booking; Asha cancelled/completed recruitment interviews and completed92/100 feedback verified. Dev mock history covered separately; no external room join.",
+      "screenshots": [
+        "student-interview-feedback.png"
+      ]
+    },
+    {
+      "case": "Accepted internship offer",
+      "result": "pass",
+      "notes": "Real accepted offer displays company, posting, dates, response time and terms; no response changed.",
+      "screenshots": [
+        "student-offer.png"
+      ]
+    },
+    {
+      "case": "Revoked certificate detail",
+      "result": "pass",
+      "notes": "Fixture revoked certificate displays completion/issue/validity dates plus revocation date and reason. Copy token/link actions present; no PDF/email action counted.",
+      "screenshots": [
+        "student-outcomes.png"
+      ]
+    },
+    {
+      "case": "Student notifications",
+      "result": "pass",
+      "notes": "Real populated notification center includes certificate revoked, issued, internship completed and started messages; no invites sent.",
+      "screenshots": [
+        "student-notifications.png"
+      ]
+    },
+    {
+      "case": "Public certificate verification",
+      "result": "pass",
+      "notes": "Entered fixture verification token privately through public lookup UI. Returned revoked/no longer valid with matching issuer, student, internship and reason. Token omitted from report and screenshots."
+    },
+    {
+      "case": "Completed application history/timeline",
+      "result": "fail",
+      "notes": "Correct student Profile and completed lifecycle notification visible, but Applications repeatedly displays0 applications/No applications yet; completed timeline unreachable.",
+      "screenshots": [
+        "student-applications.png"
+      ]
+    },
+    {
+      "case": "Responsive mobile dark and desktop light",
+      "result": "pass",
+      "notes": "Inspected actual390x844 dark pages and1365x900 light Profile using browser viewport/media emulation. Document matched viewport with no horizontal overflow; reviewed screenshots show no Flutter overflow/error surface. Console history for incognito page was not captured.",
+      "screenshots": [
+        "student-home.png",
+        "student-career.png",
+        "student-profile-desktop-light.png"
+      ]
+    },
+    {
+      "case": "Authorized live assessment attempt and answer review",
+      "result": "pass",
+      "notes": "Started fixture student attempt2, selected answers through actual UI, confirmed Submit. Server result100%,5/5,2correct and0unanswered; answer review marks selections/correct answers and explanations.",
+      "screenshots": [
+        "student-assessment-result.png"
+      ]
+    },
+    {
+      "case": "Reapply student declined offer and mock feedback",
+      "result": "pass",
+      "notes": "Genuine second fixture login. Declined offer displayed unchanged. My interviews shows completed recruitment feedback82/100 and cancelled/completed mock interview; completed mock80/100,4/5,On hold with strengths/improvements. No external room join or new booking.",
+      "screenshots": [
+        "student-reapply-declined-offer.png",
+        "student-reapply-mock-feedback.png"
+      ]
+    },
+    {
+      "case": "Reapply student failed assessment summary",
+      "result": "pass",
+      "notes": "Fixture assessment shows1/2 attempts used, Best0.0%, Pass mark not reached; did not start another attempt.",
+      "screenshots": [
+        "student-reapply-assessment.png"
+      ]
+    }
+  ],
+  "summary": {
+    "pass": 14,
+    "fail": 1
+  },
+  "limitations": [
+    "Completed application timeline could not be reached because inspected pre-fix bundle rendered no applications. Main reports raw-array parsing corrected in source; updated-bundle verification pending.",
+    "Withdrawn/reapplied application history not verified for the same known list defect.",
+    "Private proof/resume metadata and replacement controls observed; file upload, actual file download and signed-link authorization not exercised in browser.",
+    "No external interview join, invitations, PDF generation or email delivery counted as passing.",
+    "Existing historical assessment attempt reopening is not exposed; a genuine new fixture attempt and review were exercised successfully.",
+    "Initial navigation delays and stale shared-profile error were infrastructure/session-isolation issues, excluded from product failures.",
+    "Console history for the isolated page was not captured; no runtime-error/overflow surface was visibly observed in reviewed screenshots."
+  ],
+  "screenshots": [
+    "reports/verification/screenshots/student-applications.png",
+    "reports/verification/screenshots/student-assessment-detail.png",
+    "reports/verification/screenshots/student-assessment-result.png",
+    "reports/verification/screenshots/student-career.png",
+    "reports/verification/screenshots/student-home.png",
+    "reports/verification/screenshots/student-internship-eligibility.png",
+    "reports/verification/screenshots/student-interview-feedback.png",
+    "reports/verification/screenshots/student-interviews.png",
+    "reports/verification/screenshots/student-leaderboard.png",
+    "reports/verification/screenshots/student-notifications.png",
+    "reports/verification/screenshots/student-offer.png",
+    "reports/verification/screenshots/student-outcomes.png",
+    "reports/verification/screenshots/student-privacy.png",
+    "reports/verification/screenshots/student-profile-desktop-light.png",
+    "reports/verification/screenshots/student-profile.png",
+    "reports/verification/screenshots/student-reapply-assessment.png",
+    "reports/verification/screenshots/student-reapply-declined-offer.png",
+    "reports/verification/screenshots/student-reapply-mock-feedback.png",
+    "reports/verification/screenshots/student-terms.png"
+  ]
+}
