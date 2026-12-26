@@ -22,7 +22,7 @@ jobs:
         shell: bash
         working-directory: app
     env:
-      DART_DEFINES_FILE: ${{ runner.temp }}/interntrack-dart-defines.json
+      DART_DEFINES_FILE: /tmp/interntrack-dart-defines.json
 
     steps:
       - name: Check out source
